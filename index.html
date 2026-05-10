@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Tic Tac Toe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-panel" aria-label="Tic Tac Toe game">
+      <div class="scorebar" aria-label="Score board">
+        <div class="score-card score-x">
+          <span class="score-label">Player X</span>
+          <strong id="scoreX">0</strong>
+        </div>
+        <div class="score-card score-draw">
+          <span class="score-label">Draws</span>
+          <strong id="scoreDraw">0</strong>
+        </div>
+        <div class="score-card score-o">
+          <span class="score-label">Player O</span>
+          <strong id="scoreO">0</strong>
+        </div>
+      </div>
+
+      <div class="game-header">
+        <div>
+          <p class="eyebrow">Neon Arena</p>
+          <h1>Tic Tac Toe</h1>
+        </div>
+        <button class="icon-button" id="resetScore" type="button" aria-label="Reset scores" title="Reset scores">
+          <span aria-hidden="true">R</span>
+        </button>
+      </div>
+
+      <div class="status-strip">
+        <span class="turn-pill" id="turnBadge">X Turn</span>
+        <p id="statusText" aria-live="polite">Player X, claim the first square.</p>
+      </div>
+
+      <div class="board-wrap">
+        <div class="board" id="board" role="grid" aria-label="Tic Tac Toe board">
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 1" data-index="0"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 2" data-index="1"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 3" data-index="2"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 1" data-index="3"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 2" data-index="4"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 3" data-index="5"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 1" data-index="6"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 2" data-index="7"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 3" data-index="8"></button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="primary-button" id="newRound" type="button">New Round</button>
+        <div class="mode-toggle" aria-label="Opponent mode">
+          <button class="mode-button active" type="button" data-mode="friend">2 Players</button>
+          <button class="mode-button" type="button" data-mode="cpu">Vs CPU</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
